@@ -60,39 +60,7 @@ Copiar código
 
 ## 📝 Como Usar
 
-### 1. Clone o repositório:
 
-```bash
-git clone https://github.com/andredantasti/component-form.git
-2. Inclua os arquivos no seu HTML:
-html
-Copiar código
-<link rel="stylesheet" href="css/style.css">
-<script src="js/form.js" defer></script>
-3. Use a estrutura básica:
-html
-Copiar código
-<form id="form">
-  <div>
-    <label>Email</label>
-    <input type="email" id="email">
-    <p id="emailMsg" class="error-msg"></p>
-  </div>
-
-  <div>
-    <label>Senha</label>
-    <input type="password" id="password">
-    <p id="passwordMsg" class="error-msg"></p>
-  </div>
-
-  <div>
-    <label>Confirmar Senha</label>
-    <input type="password" id="confirm">
-    <p id="confirmMsg" class="error-msg"></p>
-  </div>
-
-  <button type="submit">Enviar</button>
-</form>
 🧠 Lógica de Validação (resumo)
 O JavaScript do projeto faz:
 
