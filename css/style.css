@@ -1,0 +1,297 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+:root{
+    --red-400: hsl(0, 100%, 74%);
+    --green-400: hsl(154, 59%, 51%);
+    --green-300: hsl(154, 65%, 68%);
+    
+    --purple-700: hsl(248, 32%, 49%);
+    --purple-400: hsl(247, 32%, 72%);
+    --purple-350: hsl(246, 25%, 77%);
+
+    --gray-900: hsl(249, 10%, 26%);
+    --gray-200: hsl(0, 0%, 87%);
+
+}
+
+body{
+    background-image: url('/images/bg-intro-desktop.png');
+    background-color: var(--red-400);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 70%;
+    gap: 48px;
+
+}
+
+.container-form{
+    gap: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.apresentation{
+    max-width: 525px;
+    max-height: 225px;
+    color: white;
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.apresentation > h1{
+    font-size: 50px;
+}
+
+.apresentation > p{
+    font-size: 1rem;
+}
+
+.form{
+    background-color:white;
+    max-width: 540px;
+    width: 540px;
+    height: 70%;
+    max-height: auto;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 15px;
+}
+.form > div{
+    width: 100%;
+}
+
+.header-container{
+    background-color: var(--purple-700);
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    height: 60px;
+    text-align: center;
+    display: flex;
+    box-shadow: 0 10px 2px -2px rgba(0, 0, 0, 0.2);
+}
+
+.header-container > p{
+    align-items: center;
+    align-self: center;
+    margin: 0 auto;
+}
+
+input, button{
+    width: 100%;
+    height: 56px;
+    border-radius: 5px;
+    border: 1px solid #DEDEDE;  
+    padding: 25px;  
+}
+
+#btnSubmit{
+    border: none;
+    background-color: var(--green-400);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 500;
+    padding: 0;
+    border-bottom: 3px solid #39aa79;
+    cursor: pointer;
+}
+
+#btnSubmit:hover{
+    background-color: var(--green-300);
+    transition: ease-in 0.2s;
+    border-bottom: 3px solid var(--green-400);
+}
+
+.form > p{
+    font-size: 11px;
+    text-align: center;
+    font-weight: 400;
+    color: var(--purple-350);
+}
+
+.form > p > span{
+    color: var(--red-400);
+    font-weight: bold;
+}
+
+.error{
+    border: 2px solid var(--red-400);
+}
+
+.error-msg{
+    font-size: 11px;
+    color: var(--red-400);
+    font-style: italic;
+    text-align: right;
+    
+}
+.sucess{
+    border: 2px solid var(--green-300);
+}
+
+#divName{
+    position: relative;
+}
+
+#divName > img{
+    position: absolute;
+    top:24%;
+    right: 3%;
+}
+
+#divLastName{
+    position: relative;
+}
+
+#divLastName > img {
+    position: absolute;
+    top:24%;
+    right: 3%;
+
+}
+
+.img-error{
+    display: none;
+}
+
+.img-error2{
+    display: none;
+}
+
+
+#divEmail{
+    position: relative;
+}
+
+#divEmail > img{
+    position: absolute;
+    top:24%;
+    right: 3%;
+}
+
+#divPassword{
+    position: relative;
+}
+
+#divPassword > img {
+    position: absolute;
+    top:24%;
+    right: 3%;
+
+}
+
+.img-error3{
+    display: none;
+}
+
+.img-error4{
+    display: none;
+}
+
+
+
+@media (max-width: 1024px) {
+    body > .container{
+        
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;        
+
+        
+    }
+
+    .container{
+        text-align: center;
+    }
+
+    .apresentation{
+        margin-bottom: 44px;
+        
+    }
+
+    .apresentation > h1{
+        line-height: 50px;
+        margin: 20px;
+    }
+
+    .form{
+    background-color:white;
+    max-width: 540px;
+    width: 540px;
+    height: auto;
+    max-height: auto;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 15px;
+}
+
+}
+
+
+@media (max-width: 390px) {
+    body > .container{
+        
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;        
+
+        
+    }
+
+    .container{
+        text-align: center;
+    }
+
+    .apresentation{
+        margin-bottom: 34px;
+        
+    }
+
+
+       .apresentation > h1{
+        font-size: 28px;
+        line-height: 30px;
+        width: 327px;
+    }
+
+
+    .form{
+        width: 327px;
+        height: auto;
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .header-container{
+        height: 88px;
+    }
+
+    .header-container > p{
+        width: 194px;
+    }
+
+
+
+}
